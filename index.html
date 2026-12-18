@@ -112,21 +112,47 @@
 <section id="projets">
   <h2><span class="fr">Projets</span><span class="en">Projects</span></h2>
   <div class="projects">
+
     <article>
-      <h3><span class="fr">Migration Check MK 1.6 vers 2.3</span><span class="en">Check MK migration, 1.6 to 2.3</span></h3>
-      <p class="fr">POC préalable pour mesurer l’impact et valider la compatibilité des configurations, optimisation des paramètres, puis tests approfondis des sondes et des rapports après migration.</p>
-      <p class="en">Prior POC to assess impact and validate configuration compatibility, parameter tuning, then thorough post-migration testing of checks and reports.</p>
+      <h3><span class="fr">Migration et modernisation de la supervision : Centreon vers Checkmk</span><span class="en">Monitoring migration and modernization: Centreon to Checkmk</span></h3>
+      <p class="ctx"><span class="fr">Migration progressive des actifs (serveurs, réseau, stockage, applicatif) depuis Centreon vers Checkmk, dans le cadre de la modernisation de la plateforme de supervision.</span><span class="en">Gradual migration of assets (servers, network, storage, applications) from Centreon to Checkmk, as part of the monitoring platform modernization.</span></p>
+      <ul>
+        <li><span class="fr">Analyse de l’existant Centreon, stratégie de migration et architecture cible Checkmk.</span><span class="en">Analysis of the existing Centreon setup, migration strategy and Checkmk target architecture.</span></li>
+        <li><span class="fr">Migration des actifs et reprise des contrôles : CPU, mémoire, systèmes de fichiers, interfaces réseau, services et disponibilité.</span><span class="en">Asset migration and checks takeover: CPU, memory, file systems, network interfaces, services and availability.</span></li>
+        <li><span class="fr">Intégration des contrôles spécifiques via des plugins Checkmk et SNMP.</span><span class="en">Integration of specific checks through Checkmk and SNMP plugins.</span></li>
+        <li><span class="fr">Reprise des seuils, des règles d’alerting, des périodicités et des paramètres de supervision.</span><span class="en">Takeover of thresholds, alerting rules, check intervals and monitoring settings.</span></li>
+        <li><span class="fr">Validation de la cohérence des résultats entre les deux plateformes et continuité de service pendant la transition.</span><span class="en">Validation of result consistency between both platforms and service continuity during the transition.</span></li>
+      </ul>
+      <p class="env">Centreon · Checkmk · Linux · SNMP · Python</p>
     </article>
+
     <article>
-      <h3><span class="fr">Intégration de nouveaux clients</span><span class="en">New client onboarding</span></h3>
-      <p class="fr">Matrice de flux Check MK et Splunk pour garantir une supervision conforme aux besoins du client, déploiement des pollers et du Splunk Universal Forwarder.</p>
-      <p class="en">Check MK and Splunk flow matrix to guarantee monitoring that matches client needs, deployment of pollers and the Splunk Universal Forwarder.</p>
+      <h3><span class="fr">Migration de Checkmk 1.6 vers 2.3</span><span class="en">Checkmk migration, 1.6 to 2.3</span></h3>
+      <p class="scope"><span class="fr">Plus de 42 sites et pollers, plus de 6 200 équipements, 260 000 services, en environnement multi-clients distribué.</span><span class="en">Over 42 sites and pollers, over 6,200 devices, 260,000 services, in a distributed multi-client environment.</span></p>
+      <p class="ctx"><span class="fr">Pilotage technique et réalisation de la migration in-place de l’ensemble de l’environnement de supervision.</span><span class="en">Technical lead and execution of the in-place migration of the entire monitoring environment.</span></p>
+      <ul>
+        <li><span class="fr">Analyse de l’existant et étude de compatibilité des composants de supervision.</span><span class="en">Analysis of the existing setup and compatibility study of monitoring components.</span></li>
+        <li><span class="fr">Migration in-place sur tout le périmètre, en préservant la continuité de la supervision entre sites centraux et pollers.</span><span class="en">In-place migration across the whole scope, preserving monitoring continuity between central sites and pollers.</span></li>
+        <li><span class="fr">Audit du patrimoine de plugins développés pour les besoins spécifiques des clients.</span><span class="en">Audit of the plugin base built for client-specific needs.</span></li>
+        <li><span class="fr">Refonte des plugins historiques (Legacy Checks) vers la nouvelle API v2, et modernisation de la découverte des services et de la collecte.</span><span class="en">Rework of legacy plugins (Legacy Checks) to the new API v2, and modernization of service discovery and data collection.</span></li>
+        <li><span class="fr">Validation fonctionnelle des plugins migrés et contrôle de la cohérence des résultats.</span><span class="en">Functional validation of migrated plugins and consistency checks of results.</span></li>
+      </ul>
+      <p class="env">Checkmk 1.6 / 2.3 · Python · API v2 · Service Discovery · Linux · <span class="fr">architecture multi-sites</span><span class="en">multi-site architecture</span></p>
     </article>
+
     <article>
-      <h3><span class="fr">Alerte vers ticket</span><span class="en">From alert to ticket</span></h3>
-      <p class="fr">Chaîne Splunk ITSI vers iTop pour transformer les alertes de supervision en tickets d’incident, sans ressaisie.</p>
-      <p class="en">Splunk ITSI to iTop pipeline that turns monitoring alerts into incident tickets, with no manual re-entry.</p>
+      <h3><span class="fr">Interconnexion de Zabbix, Centreon et JBoss avec Checkmk</span><span class="en">Integrating Zabbix, Centreon and JBoss with Checkmk</span></h3>
+      <p class="ctx"><span class="fr">Pour les clients qui conservent leur outil de supervision (Centreon, Zabbix) mais veulent une vue unique dans Checkmk.</span><span class="en">For clients who keep their own monitoring tool (Centreon, Zabbix) but want a single view in Checkmk.</span></p>
+      <ul>
+        <li><span class="fr">Étude des besoins d’interconnexion entre les plateformes de supervision.</span><span class="en">Study of interconnection needs between monitoring platforms.</span></li>
+        <li><span class="fr">Scripts Python interrogeant les API de Zabbix et de Centreon pour remonter leurs états dans Checkmk.</span><span class="en">Python scripts querying the Zabbix and Centreon APIs to feed their states into Checkmk.</span></li>
+        <li><span class="fr">Intégration de la supervision des environnements JBoss dans Checkmk.</span><span class="en">Integration of JBoss environment monitoring into Checkmk.</span></li>
+        <li><span class="fr">Adaptation de la collecte et des contrôles aux spécificités de chaque environnement.</span><span class="en">Adaptation of data collection and checks to each environment’s specifics.</span></li>
+        <li><span class="fr">Tests de fonctionnement et validation de la fiabilité des données et des états remontés.</span><span class="en">Functional tests and validation of the reliability of the data and states reported.</span></li>
+      </ul>
+      <p class="env">Checkmk · Zabbix · Centreon · JBoss · Python · Linux · API · SNMP</p>
     </article>
+
   </div>
 </section>
 

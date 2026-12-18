@@ -72,9 +72,14 @@ details ul{margin:0 0 .5rem;padding-left:1.1rem;max-width:46rem}
 details li{margin:.35rem 0}
 
 /* projets */
-.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.5rem}
-.projects article{padding:1.25rem 0 0;border-top:2px solid var(--accent)}
-.projects p{margin:0;color:var(--muted);font-size:.98rem}
+.projects{display:grid;gap:2.5rem}
+.projects article{padding-top:1.25rem;border-top:2px solid var(--accent);max-width:50rem}
+.projects h3{font-size:1.2rem;margin-bottom:.6rem}
+.projects .ctx{margin:0 0 .75rem;color:var(--muted)}
+.projects .scope{margin:0 0 .6rem;font-weight:500;padding-left:.8rem;border-left:3px solid var(--accent)}
+.projects ul{margin:0 0 .9rem;padding-left:1.1rem}
+.projects li{margin:.35rem 0}
+.projects .env{margin:0;font-size:.9rem;color:var(--muted);font-family:var(--mono)}
 
 /* compétences */
 .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 2.5rem;margin:0}
