@@ -12,8 +12,8 @@
     html.lang = lang;
     btn.textContent = lang === "fr" ? "EN" : "FR";
     document.title = lang === "fr"
-      ? "Youssef Bouddira – Consultant supervision et observabilité"
-      : "Youssef Bouddira – Monitoring and observability consultant";
+      ? "Youssef Bouddira – Consultant Supervision & Observabilité"
+      : "Youssef Bouddira – Monitoring & Observability Consultant";
   }
 
   var initial = read() || ((navigator.language || "fr").toLowerCase().indexOf("fr") === 0 ? "fr" : "en");
