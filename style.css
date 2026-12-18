@@ -67,6 +67,7 @@ summary::-webkit-details-marker{display:none}
 summary .d{font-weight:400;color:var(--muted);font-size:.95rem}
 summary:hover .t{color:var(--accent)}
 .org{margin:.2rem 0 .6rem;color:var(--muted);font-size:.95rem}
+.scope{margin:0 0 .75rem;max-width:46rem;font-weight:500;padding-left:.8rem;border-left:3px solid var(--accent)}
 details ul{margin:0 0 .5rem;padding-left:1.1rem;max-width:46rem}
 details li{margin:.35rem 0}
 
